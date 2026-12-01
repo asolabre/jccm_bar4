@@ -1,0 +1,15 @@
+﻿<plugins>
+	<pyqgis_plugin name="JCCM Carreteras" version="4.11">
+		<description>
+			Herramienta de gestion de Carreteras, Catastro y Dominio Público de Castilla - La Mancha. versión para QGIS4 y datos de carrteras formato RT_JCCM.
+            
+            Road, Cadastre and Public Domain Management Tool of Castilla - La Mancha
+		</description>
+		<homepage>https://github.com/asolabre/jccm_bar4/</homepage>
+		<qgis_minimum_version>4.0</qgis_minimum_version>
+		<file_name>jccm_bar4.zip</file_name>
+		<author_name>Agustín Solabre (desde v.1.23b)</author_name>
+		<download_url>https://github.com/asolabre/jccm_bar4/raw/refs/heads/main/jccm_bar4.zip</download_url>
+	</pyqgis_plugin>
+
+</plugins>
